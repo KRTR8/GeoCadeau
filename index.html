@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>GeoCadeau • Noël 2026</title>
+<meta name="description" content="Une petite surprise de Noël de la part de ton frère.">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="brand"><span class="star">✳</span> GeoCadeau</div><span class="season">Noël 2026</span></header>
+<main>
+<section id="welcome" class="welcome">
+<div class="ornaments" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+<div class="gift" aria-hidden="true"><div class="bow"><i></i><i></i></div><div class="lid"></div><div class="gift-body"><div class="ribbon"></div></div><span class="gift-tag">Pour toi ♡</span></div>
+<div class="eyebrow">Une surprise de ton frère</div>
+<h1>Joyeux Noël<br>ma sœur !</h1>
+<p>Cette année, le papier change.<br>Mais la tradition reste.</p>
+<button id="open" class="primary">Ouvrir mon cadeau <span>✦</span></button>
+<small>La Banque du Frangin</small>
+</section>
+<section id="shop" hidden>
+<div class="intro"><span class="eyebrow">La Banque du Frangin</span><h1>À toi de te faire plaisir.</h1><p>Choisis les boutiques qui te font envie et répartis ton cadeau comme tu veux.</p></div>
+<div class="wallet"><div class="wallet-top"><span>Ton cadeau de Noël</span><span>✦</span></div><div class="money">150 <span>€</span></div><div class="meter" role="progressbar" aria-label="Budget attribué" aria-valuemin="0" aria-valuemax="150" aria-valuenow="0"><div id="fill"></div></div><div class="wallet-bottom"><span id="used">0 € sélectionné</span><strong id="remaining">150 € restants</strong></div></div>
+<div class="layout"><div>
+<h2>Choisis tes enseignes</h2><p class="hint">Suggestions de boutiques. Les bons disponibles et leurs montants seront vérifiés dans Swile par ton frère.</p>
+<div class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Rechercher une enseigne" aria-label="Rechercher une enseigne"></div>
+<div id="categories" class="categories" aria-label="Catégories"></div>
+<div id="catalog" class="catalog"></div>
+<form id="custom" class="custom"><label for="other">Ta boutique n'est pas dans la liste ?</label><div><input id="other" maxlength="70" placeholder="Nom de l'enseigne" required><button class="secondary" type="submit">Ajouter</button></div><small>Propose n'importe quelle enseigne : ton frère vérifiera si un bon est disponible.</small></form>
+</div><aside class="cart"><h2>Mon panier <span id="count" class="count">0</span></h2><div id="cartitems"></div><div class="total"><span>Total</span><strong id="total">0 €</strong></div><p id="cartnote" class="hint">Il te reste 150 € à répartir.</p><button id="review" class="primary" disabled>Préparer ma sélection</button><small>Pas de paiement ici. Ton frère achète les bons choisis après confirmation.</small></aside></div>
+<footer>Fait avec amour & un soupçon de technologie. ♡</footer>
+</section>
+</main>
+<dialog id="receipt"><button class="close" id="close" aria-label="Fermer">×</button><span class="eyebrow">Ton cadeau, tes envies</span><h2>Ta sélection est prête !</h2><p>Envoie-la à ton frère sur WhatsApp. Il vérifiera les montants et te transmettra les bons cadeaux.</p><pre id="message"></pre><button id="whatsapp" class="primary">Partager par WhatsApp</button><button id="copy" class="secondary">Copier ma sélection</button><p id="copied" role="status"></p><small>Choisis ton frère dans tes contacts WhatsApp. Aucun bon n'est acheté automatiquement.</small></dialog>
+</body></html>
